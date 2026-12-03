@@ -63,7 +63,8 @@ class AppConstants {
 
   static const int discountTier4ItemsThreshold = 4;
   static const double discountTier4Rate = 0.20;
-
+  static const double premiumsubtotaldiscount=1000;
+  static const double discoutpremium=0.30; 
   static const double noDiscountRate = 0.0;
 
   // ===== Decimal Precision =====
